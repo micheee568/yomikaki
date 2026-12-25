@@ -19,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="relative z-10">
           <Nav />
         </div>
-        <main className="relative z-10 mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>
+        <main className="relative z-20 mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>
         <footer className="relative z-10 mx-auto flex w-full max-w-3xl items-end justify-between gap-4 px-4 pb-8 text-xs text-muted">
           <p>
           Dictionary data from{" "}
